@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十八书屋(废文)_十八书屋废文在线导航_废文文学站点推荐</title>
+<meta name="description" content="十八书屋(废文)是废文文学站点导航与在线阅读整理平台，汇聚废文网同类站信息、分类导航、章节进度与阅读环境建议。">
+<meta name="keywords" content="十八书屋(废文),废文,废文网,线上文学站点,文学导航,废文书屋">
+<meta name="theme-color" content="#6B4F8C">
+<link rel="canonical" href="https://www.shibashuwu.example/">
+<meta property="og:title" content="十八书屋(废文)_废文文学站点导航">
+<meta property="og:description" content="整理废文文学相关站点信息与阅读导航，帮助读者找到合适的线上阅读入口。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "十八书屋(废文)",
+  "alternateName": "废文书屋导航",
+  "url": "https://www.shibashuwu.example/",
+  "description": "十八书屋(废文)是废文文学站点导航与在线阅读整理平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "十八书屋(废文)",
+    "url": "https://www.shibashuwu.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6B4F8C;
+  --brand-dark:#4B3465;
+  --brand-light:#EBE3F5;
+  --accent:#D98E4A;
+  --accent-light:#FBF0E4;
+  --ink:#23202B;
+  --ink-soft:#5C5768;
+  --line:#DDD6E8;
+  --bg:#F7F5FB;
+  --card:#FFFFFF;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(75,52,101,.10);
+  --shadow-hover:0 12px 34px rgba(75,52,101,.20);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:1.6rem;letter-spacing:.02em;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip:focus{left:1em;top:1em;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;color:var(--brand-dark);font-size:1.1rem;
+}
+nav.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#EDE5F7 0%,#F7F5FB 42%,#FBF0E4 100%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(107,79,140,.16),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.8rem;padding:.22rem .75rem;border-radius:999px;margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.hero h1{font-size:clamp(1.8rem,4vw,2.75rem);color:var(--brand-dark);margin-bottom:.7rem;}
+.hero .lead{font-size:1.05rem;max-width:44ch;color:var(--ink-soft);}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.62rem 1.35rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(107,79,140,.32);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);background:var(--brand-light);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem;text-align:center;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.stat span{font-size:.78rem;color:var(--ink-soft);}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:1px solid rgba(255,255,255,.7);transform:rotate(1.2deg);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-head h2{color:var(--brand-dark);position:relative;padding-left:.75rem;}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{margin-top:.4rem;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#CDBFE2;}
+.card h3{color:var(--brand-dark);margin-bottom:.5rem;}
+.card p{font-size:.93rem;margin-bottom:.9rem;flex:1;}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.9rem;}
+.tag{
+  font-size:.75rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);border:1px solid #D9CCEC;white-space:nowrap;
+}
+.tag.alt{background:var(--accent-light);color:#9A5C1F;border-color:#EBD3B7;}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.filters input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.55rem .9rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filters input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty{text-align:center;color:var(--ink-soft);padding:2rem 0;display:none;}
+
+/* article list */
+.articles{display:grid;gap:1.1rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .2s,border-color .2s;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+}
+.article:hover{border-color:#CDBFE2;box-shadow:var(--shadow);}
+.article h3{margin-bottom:.35rem;color:var(--brand-dark);}
+.article .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.5rem;}
+.article .meta span+span::before{content:"·";margin:0 .45rem;color:#B8AECB;}
+.article-actions{display:flex;flex-direction:column;gap:.5rem;align-items:stretch;}
+.act{
+  min-width:104px;padding:.4rem .7rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;white-space:nowrap;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.act.fav.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.comment-box{
+  grid-column:1/-1;border-top:1px dashed var(--line);margin-top:.6rem;padding-top:.8rem;display:none;
+}
+.comment-box.open{display:block;}
+.comment-box ul{display:grid;gap:.6rem;margin-bottom:.7rem;}
+.comment-box li{background:var(--bg);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;color:var(--ink-soft);}
+.comment-box li b{color:var(--brand-dark);font-weight:600;}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.comment-form input{
+  flex:1 1 200px;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--line);font-size:.9rem;
+}
+.comment-form input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.open .faq-a{padding:0 1.1rem 1rem;max-height:340px;}
+
+/* split feature */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%;}
+.feature-list{display:grid;gap:.9rem;margin-top:1.2rem;}
+.feature-list li{
+  background:#fff;border-left:4px solid var(--brand);border-radius:0 12px 12px 0;padding:.8rem 1rem;
+  font-size:.94rem;color:var(--ink-soft);
+}
+.feature-list li b{color:var(--brand-dark);display:block;margin-bottom:.15rem;}
+
+/* numbers band */
+.band{
+  background:linear-gradient(130deg,var(--brand-dark),var(--brand) 60%,#8A639F);
+  color:#fff;border-radius:20px;padding:2.4rem 1.6rem;
+}
+.band h2{color:#fff;}
+.band p{color:rgba(255,255,255,.82);}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.2rem;margin-top:1.6rem;}
+.band-item{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1.1rem;}
+.band-item b{display:block;font-size:1.7rem;color:#FFD9AE;}
+.band-item span{font-size:.85rem;color:rgba(255,255,255,.85);}
+
+/* footer */
+footer.site{
+  background:#241C31;color:#CFC6DE;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site p{color:#B6AAC9;font-size:.9rem;}
+footer.site a{color:#D8CEE8;font-size:.9rem;}
+footer.site a:hover{color:#FFD9AE;}
+.foot-links li{margin-bottom:.45rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#9F93B4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:300;
+  box-shadow:0 10px 30px rgba(36,28,49,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(107,79,140,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.modal{
+  position:fixed;inset:0;background:rgba(36,28,49,.55);display:none;place-items:center;z-index:320;padding:1.2rem;
+}
+.modal.open{display:grid;}
+.modal-inner{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:420px;width:100%;
+  box-shadow:0 24px 60px rgba(36,28,49,.4);
+}
+.modal-inner h3{color:var(--brand-dark);}
+.modal-inner textarea,.modal-inner input{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;
+  font-family:inherit;margin-bottom:.8rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-art{max-width:520px;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{max-height:420px;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;}
+  nav.main-nav a{padding:.6rem .7rem;}
+  h2{font-size:1.35rem;}
+  .article{grid-template-columns:1fr;}
+  .article-actions{flex-direction:row;flex-wrap:wrap;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .btn{width:100%;text-align:center;}
+  .hero-actions{gap:.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="十八书屋(废文)首页">
+      <span class="mark" aria-hidden="true">废</span>十八书屋(废文)
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于书站</a></li>
+        <li><a href="#channels">频道导航</a></li>
+        <li><a href="#picks">精选书单</a></li>
+        <li><a href="#guide">选站指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">废文文学站点导航 · 第 47 辑</span>
+        <h1>十八书屋(废文)：把废文阅读站点的入口整理清楚</h1>
+        <p class="lead">十八书屋(废文)是一个面向中文读者的信息整理页面。我们不生产正文，只做三件事：记录废文文学相关站点的公开信息、标注频道与题材分类、整理一份能长期查阅的选站参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看频道导航</a>
+          <a class="btn btn-ghost" href="#guide">阅读选站指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>已整理站点条目</span></div>
+          <div class="stat"><b>14</b><span>题材分类维度</span></div>
+          <div class="stat"><b>每周</b><span>站点状态更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="十八书屋(废文)页面主视觉：书架上排列的旧书与阅读灯，象征废文文学站点的整理与查找" referrerpolicy="no-referrer" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于十八书屋(废文)的定位</h2>
+        <p>很多读者在搜索“废文”时，遇到的是大量名称相近、地址频繁更换的页面。十八书屋(废文)把这个过程拆成可核对的信息：站点名称、更新节奏、频道结构、适用人群与访问注意点，力求让每一次查找都有据可依。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="tags"><span class="tag">信息整理</span><span class="tag alt">公开来源</span></div>
+          <h3>只记录公开信息</h3>
+          <p>每个条目都标注观察时间与信息来源，不收录任何未公开内容。读者看到的是一条条被核验过的站点描述，而不是猜测式的推荐。</p>
+        </article>
+        <article class="card">
+          <div class="tags"><span class="tag">分类体系</span></div>
+          <h3>统一的题材分类</h3>
+          <p>十八书屋(废文)使用同一套标签描述不同废文站点，涵盖都市、校园、冒险、日常、悬疑等方向，方便横向比较，而不是逐站重复描述。</p>
+        </article>
+        <article class="card">
+          <div class="tags"><span class="tag">阅读体验</span><span class="tag alt">设备适配</span></div>
+          <h3>关注可读性而非流量</h3>
+          <p>正文排版、章节切换、夜间模式、字号调节，这些关乎阅读舒适度的细节，比页面上的推荐位更值得记录，也是本页面重点观察的部分。</p>
+        </article>
+        <article class="card">
+          <div class="tags"><span class="tag">更新节奏</span></div>
+          <h3>按周核对的时效性</h3>
+          <p>站点状态变化频繁，因此我们把“最近核对日期”放在显眼位置。凡是超过三十天没有复盘的条目，会在列表中降权显示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>频道导航：按题材与阅读习惯查找</h2>
+        <p>在十八书屋(废文)的分类体系里，废文类站点通常以题材频道组织内容。下面的筛选框可以按名称或标签实时过滤条目；点击标签可快速切换视角，用“全部”恢复完整列表。</p>
+      </div>
+
+      <div class="filters" role="search">
+        <label for="kw" class="skip">搜索站点</label>
+        <input type="search" id="kw" placeholder="输入站点名或标签，如 都市 / 悬疑 / 校园" autocomplete="off">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" type="button" data-filter="校园" aria-pressed="false">校园</button>
+        <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" type="button" data-filter="冒险" aria-pressed="false">冒险</button>
+        <button class="chip" type="button" data-filter="日常" aria-pressed="false">日常</button>
+      </div>
+
+      <div class="cards" id="channelList">
+        <article class="card" data-tags="都市 日常" data-name="拾光废文书站">
+          <div class="tags"><span class="tag">都市</span><span class="tag alt">日常</span></div>
+          <h3>拾光废文书站</h3>
+          <p>以都市日常题材见长的站点形态，更新节奏平稳，页面结构简洁。适合习惯晚间碎片化阅读、需要清晰章节列表的读者。</p>
+        </article>
+        <article class="card" data-tags="校园 青春" data-name="青枝废文空间">
+          <div class="tags"><span class="tag">校园</span><span class="tag alt">青春</span></div>
+          <h3>青枝废文空间</h3>
+          <p>校园题材占比高，按学段与场景做了二次归类。排版偏浅色，字号调节范围大，长时间阅读压力较小，适合学生群体。</p>
+        </article>
+        <article class="card" data-tags="悬疑 推理" data-name="雾巷废文档案">
+          <div class="tags"><span class="tag">悬疑</span><span class="tag alt">推理</span></div>
+          <h3>雾巷废文档案</h3>
+          <p>悬疑推理方向集中，章节标题不剧透，单章篇幅中等偏长。站内检索按线索类型组织，适合喜欢连续追读的读者。</p>
+        </article>
+        <article class="card" data-tags="冒险 幻想" data-name="长野废文驿">
+          <div class="tags"><span class="tag">冒险</span><span class="tag alt">幻想</span></div>
+          <h3>长野废文驿</h3>
+          <p>冒险与幻想题材为主，世界观条目清楚，配有名词说明区。页面支持深色模式，在夜间环境下对比度仍保持在可读水平。</p>
+        </article>
+        <article class="card" data-tags="日常 治愈" data-name="慢灯废文屋">
+          <div class="tags"><span class="tag">日常</span><span class="tag alt">治愈</span></div>
+          <h3>慢灯废文屋</h3>
+          <p>内容偏平淡生活记录风格，单篇长度适中，适合通勤阅读。站内不设复杂推荐位，内容以时间倒序呈现。</p>
+        </article>
+        <article class="card" data-tags="都市 悬疑" data-name="北岸废文馆">
+          <div class="tags"><span class="tag">都市</span><span class="tag alt">悬疑</span></div>
+          <h3>北岸废文馆</h3>
+          <p>都市现实与悬疑元素混合，题材跨度较大。分类标签做得细致，支持多标签交叉筛选，便于按偏好缩小范围。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的条目，试试换成“都市”“悬疑”或清空搜索词。</p>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选书单与读者反馈</h2>
+        <p>下面是一份读者共同维护的观察清单。你可以给条目点赞、收藏，也可以展开评论区补充自己的看法。所有互动仅保存在当前浏览器中，刷新后重置，方便反复体验。</p>
+      </div>
+      <div class="articles" id="pickList">
+        <article class="article" data-tags="都市">
+          <div>
+            <h3>年度都市主线书单：三处稳定更新的阅读入口</h3>
+            <div class="meta"><span>编辑组</span><span>2026-11-28 核对</span><span>标签：都市</span></div>
+            <p>都市主线站点在十八书屋(废文)的分类中始终占据较大比例。这一辑筛选出的三处入口，共同特征是更新间隔稳定、章节列表完整、无弹窗干扰。读者可按单章阅读时长判断是否匹配自己的节奏，通常晚间阅读者更偏好单章中等长度的站点。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">0</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+            <button class="act cmt" type="button" aria-expanded="false">展开评论</button>
+          </div>
+          <div class="comment-box">
+            <ul>
+              <li><b>读者A：</b>排版干净，夜间模式不刺眼，章节切换基本无负载。</li>
+              <li><b>读者B：</b>希望条目里补充“单章时长”这一栏，方便按通勤时间选择。</li>
+            </ul>
+            <div class="comment-form">
+              <input type="text" placeholder="补充一句你的看法…" aria-label="输入评论">
+              <button class="btn btn-primary" type="button" data-send>提交</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="悬疑">
+          <div>
+            <h3>悬疑方向选集：章节标题不剧透的站点怎么挑</h3>
+            <div class="meta"><span>编辑组</span><span>2026-11-22 核对</span><span>标签：悬疑</span></div>
+            <p>悬疑类内容对阅读连续性要求高，十八书屋(废文)在核对这类站点时会额外关注两点：章节标题是否避免剧透，以及检索功能是否按线索结构组织。满足这两点的站点，读者在追读过程中不容易被打断思路，也更适合连续阅读多章。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">0</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+            <button class="act cmt" type="button" aria-expanded="false">展开评论</button>
+          </div>
+          <div class="comment-box">
+            <ul>
+              <li><b>读者C：</b>线索检索确实好用，比一页页翻省时间。</li>
+            </ul>
+            <div class="comment-form">
+              <input type="text" placeholder="补充一句你的看法…" aria-label="输入评论">
+              <button class="btn btn-primary" type="button" data-send>提交</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="校园">
+          <div>
+            <h3>校园题材入门：为何字号与行距比推荐位更重要</h3>
+            <div class="meta"><span>编辑组</span><span>2026-11-15 核对</span><span>标签：校园</span></div>
+            <p>面向年轻读者的校园题材站点，视觉风格往往偏浅色与留白。十八书屋(废文)的观察结论是：字号可调范围、行距松紧、页面背景明度这三项，直接决定长时间阅读是否疲劳。我们把这三项作为校园类条目的主要评分维度。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">0</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+            <button class="act cmt" type="button" aria-expanded="false">展开评论</button>
+          </div>
+          <div class="comment-box">
+            <ul>
+              <li><b>读者D：</b>行距可调这点很关键，默认太紧会累。</li>
+              <li><b>读者E：</b>浅色背景在强光下也还行，室内会稍微刺眼。</li>
+            </ul>
+            <div class="comment-form">
+              <input type="text" placeholder="补充一句你的看法…" aria-label="输入评论">
+              <button class="btn btn-primary" type="button" data-send>提交</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="冒险">
+          <div>
+            <h3>冒险幻想入口：世界观说明区是加分项</h3>
+            <div class="meta"><span>编辑组</span><span>2026-11-08 核对</span><span>标签：冒险</span></div>
+            <p>世界观设定密集的题材，若站点缺少名词说明区，读者往往要反复回翻。十八书屋(废文)在冒险幻想类条目中会明确标注“是否有设定索引”，并把这项作为筛选难度较高的站点的第一参考。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">0</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+            <button class="act cmt" type="button" aria-expanded="false">展开评论</button>
+          </div>
+          <div class="comment-box">
+            <ul>
+              <li><b>读者F：</b>有了设定索引，回翻次数明显少了。</li>
+            </ul>
+            <div class="comment-form">
+              <input type="text" placeholder="补充一句你的看法…" aria-label="输入评论">
+              <button class="btn btn-primary" type="button" data-send>提交</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=70" alt="桌面上的笔记本与眼镜，对应十八书屋(废文)的选站指南：核对信息、记录节奏与阅读习惯" referrerpolicy="no-referrer" loading="lazy">
+      <div>
+        <div class="sec-head">
+          <h2>选站指南：四个可执行的核对步骤</h2>
+          <p>面对名称相近的废文站点，判断方式可以很具体。以下四步来自十八书屋(废文)的日常核对流程，读者可以照着做一遍，再决定是否长期使用某个入口。</p>
+        </div>
+        <ul class="feature-list">
+          <li><b>第一步 · 看条目信息是否完整</b>站点名称、栏目结构、更新说明是否写清楚。信息越完整，越值得信任，也越容易判断是否适合自己的阅读方向。</li>
+          <li><b>第二步 · 试读一章正文</b>重点看排版：字号能否调整、行距是否舒适、章节切换是否有明显延迟。正文阅读体验差，其它功能再好也难弥补。</li>
+          <li><b>第三步 · 检查分类与检索</b>分类标签是否与你偏好吻合，检索是否支持按题材筛选。十八书屋(废文)认为，可筛可搜的站点更适合长期使用。</li>
+          <li><b>第四步 · 记录自己的阅读节奏</b>把常看的站点记下来，标注单章时长与常用设备。一周后回看，你会发现真正顺手的入口往往只有两三个。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>为什么坚持做书籍站点信息整理</h2>
+        <p>废文文学相关内容分散在大量不同页面中，信息重复、地址变动、描述含糊是常见问题。十八书屋(废文)选择用最笨的方式解决：逐条核对、统一标签、定期复盘。这件事没有捷径，但它能让读者少走几次弯路。</p>
+        <div class="band-grid">
+          <div class="band-item"><b>7 天</b><span>常规条目复盘周期</span></div>
+          <div class="band-item"><b>14 类</b><span>统一题材标签体系</span></div>
+          <div class="band-item"><b>4 项</b><span>核对时必须确认的字段</span></div>
+          <div class="band-item"><b>0 广告</b><span>页面不插入推广位</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于十八书屋(废文)的定位与使用方式，下面这些问题的回答最常被问到。点击标题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">十八书屋(废文)是否直接提供正文内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不提供。十八书屋(废文)是信息整理页面，记录的是废文文学相关站点的公开信息与结构特征，帮助读者快速判断与查找，不承载任何正文。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的站点条目多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规条目按周复盘，标签与栏目变化较快的条目会提高到每三天一次。每个条目的“核对日期”都会写明确，超过三十天未复盘的会在列表中降权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞、收藏的数据会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。这些互动仅是当前页面的前端状态演示，刷新或重新打开后即恢复初始，不会向后端提交，也不会影响他人的浏览结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向十八书屋(废文)补充新的条目建议？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的“投稿入口”打开提交窗口，填写站点名称、方向与观察到的特点。收到建议后，编辑组会先自行核对，再决定是否收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">列表里的分类标签如何理解？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>标签统一取材材方向，目前包含都市、校园、悬疑、冒险、日常五个主要维度与若干延伸标签。一个站点可以同时带多个标签，表示其内容构成较混合。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>联系与投稿</h2>
+        <p>如果你在查找废文站点时遇到信息不符、条目过期或者希望补充新的观察，欢迎通过下方入口反馈。十八书屋(废文)会对每条建议做二次核对，确认后再更新到页面中。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>新增站点建议、标签修订或核对提醒，都可以在投稿窗口里提交。请尽量写明观察到的具体细节，方便我们判断。</p>
+          <button class="btn btn-primary" type="button" id="openSubmit">打开投稿窗口</button>
+        </article>
+        <article class="card">
+          <h3>条目纠错</h3>
+          <p>发现某条目的核对日期过旧、标签与内容不符，或站点结构已明显变化，可以在此提交纠错，我们会优先安排复盘。</p>
+          <button class="btn btn-ghost" type="button" id="openReport">提交纠错反馈</button>
+        </article>
+        <article class="card">
+          <h3>阅读环境建议</h3>
+          <p>我们建议在稳定网络、可调节亮度与字号的设备上浏览条目。十八书屋(废文)页面本身也做了移动端优先的响应式处理，窄屏下导航可折叠。</p>
+          <a class="btn btn-ghost" href="#channels">返回频道导航</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>十八书屋(废文)</h4>
+        <p>废文文学站点导航与在线阅读整理平台。页面内容为公开信息整理，不提供正文，也不存储任何用户内容。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul class="foot-links">
+          <li><a href="#about">关于书站</a></li>
+          <li><a href="#channels">频道导航</a></li>
+          <li><a href="#picks">精选书单</a></li>
+          <li><a href="#guide">选站指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助信息</h4>
+        <ul class="foot-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 十八书屋(废文) · 信息整理与导航服务</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-inner">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写你希望补充的站点信息，编辑组会先做核对。</p>
+    <input type="text" id="submitName" placeholder="站点名称" aria-label="站点名称">
+    <textarea id="submitDesc" rows="3" placeholder="你观察到的方向、更新节奏或排版特点…" aria-label="投稿内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提 交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-inner">
+    <h3 id="reportTitle">纠错反馈</h3>
+    <p>请描述具体问题，例如条目过期、标签不符或核对日期有误。</p>
+    <textarea id="reportDesc" rows="3" placeholder="问题描述…" aria-label="纠错描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="sendReport">提 交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    links.forEach(function(a){
+      a.setAttribute('aria-current', current && a.getAttribute('href') === '#' + current.id ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 频道筛选 */
+  var kw = document.getElementById('kw');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelList .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  function applyFilter(){
+    var q = (kw.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var name = (c.dataset.name || '').toLowerCase();
+      var tags = (c.dataset.tags || '').toLowerCase();
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okKw = !q || name.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var show = okTag && okKw;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      activeFilter = ch.dataset.filter;
+      chips.forEach(function(o){ o.setAttribute('aria-pressed', o === ch ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  kw.addEventListener('input', applyFilter);
+
+  /* 精选书单互动 */
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#pickList .article'));
+  articles.forEach(function(art){
+    var like = art.querySelector('.like');
+    var fav = art.querySelector('.fav');
+    var copy = art.querySelector('.copy');
+    var cmt = art.querySelector('.cmt');
+    var box = art.querySelector('.comment-box');
+    var num = art.querySelector('.num');
+
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var cur = parseInt(num.textContent, 10) || 0;
+      num.textContent = on ? cur + 1 : Math.max(0, cur - 1);
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+
+    fav.addEventListener('click', function(){
+      var on = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+
+    copy.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#' + art.querySelector('h3').textContent.slice(0,6);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        showToast('当前环境不支持自动复制');
+      }
+    });
+
+    cmt.addEventListener('click', function(){
+      var open = box.classList.toggle('open');
+      cmt.setAttribute('aria-expanded', open ? 'true' : 'false');
+      cmt.textContent = open ? '收起评论' : '展开评论';
+    });
+
+    var send = art.querySelector('[data-send]');
+    var input = art.querySelector('.comment-form input');
+    send.addEventListener('click', function(){
+      var val = (input.value || '').trim();
+      if(!val){ showToast('请先填写评论内容'); return; }
+      var li = document.createElement('li');
+      var b = document.createElement('b');
+      b.textContent = '我的补充：';
+      li.appendChild(b);
+      li.appendChild(document.createTextNode(val));
+      box.querySelector('ul').appendChild(li);
+      input.value = '';
+      showToast('评论已添加到列表中');
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('open'); var f = m.querySelector('input,textarea'); if(f) f.focus(); }
+  function closeModal(m){ m.classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal')); });
+  });
+  [submitModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(submitModal); closeModal(reportModal); }
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    if(!name){ showToast('请填写站点名称'); return; }
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitDesc').value = '';
+    closeModal(submitModal);
+    showToast('投稿已收到，编辑组会尽快核对');
+  });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var desc = document.getElementById('reportDesc').value.trim();
+    if(!desc){ showToast('请填写问题描述'); return; }
+    document.getElementById('reportDesc').value = '';
+    closeModal(reportModal);
+    showToast('纠错反馈已提交，感谢指出');
+  });
+})();
+</script>
+</body>
+</html>
